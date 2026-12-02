@@ -1,0 +1,13 @@
+{
+  "name": "snake-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}

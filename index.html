@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern, polished Snake game playable in your browser.">
+  <title>Snake</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hud" aria-label="Scoreboard">
+      <div class="brand">
+        <p class="eyebrow">Classic, polished</p>
+        <h1>Snake</h1>
+      </div>
+      <div class="scores">
+        <div class="score-card">
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="score-card">
+          <span class="label">High Score</span>
+          <strong id="highScore">0</strong>
+        </div>
+      </div>
+    </header>
+
+    <main class="game-area">
+      <div class="board-wrap">
+        <canvas id="board" width="600" height="600" aria-label="Snake game board" role="img"></canvas>
+
+        <div id="overlay" class="overlay" aria-live="polite">
+          <div class="overlay-card">
+            <p id="overlayEyebrow" class="eyebrow">Ready?</p>
+            <h2 id="overlayTitle">Snake</h2>
+            <p id="overlayMessage">Press Space / Tap to Start</p>
+            <p id="overlaySubtext" class="subtext">Arrow keys or WASD to move. P or Esc to pause.</p>
+            <div id="newHighScore" class="badge hidden">New High Score!</div>
+            <button id="primaryAction" class="primary-btn" type="button">Play</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <button id="pauseBtn" class="control-btn" type="button" aria-label="Pause or resume game">Pause</button>
+        <button id="settingsBtn" class="control-btn" type="button" aria-expanded="false" aria-controls="settingsPanel">Settings</button>
+      </div>
+
+      <section id="settingsPanel" class="settings hidden" aria-label="Game settings">
+        <div class="setting">
+          <label for="wallMode">Wall mode</label>
+          <select id="wallMode">
+            <option value="solid">Solid walls</option>
+            <option value="wrap">Wrap-around</option>
+          </select>
+        </div>
+        <div class="setting">
+          <label for="difficulty">Difficulty</label>
+          <select id="difficulty">
+            <option value="slow">Slow</option>
+            <option value="normal" selected>Normal</option>
+            <option value="fast">Fast</option>
+          </select>
+        </div>
+        <div class="setting setting-toggle">
+          <label for="soundToggle">Sound</label>
+          <input id="soundToggle" type="checkbox" checked>
+        </div>
+        <p class="settings-note">Changes apply on next game.</p>
+      </section>
+
+      <p class="mobile-hint">Swipe on the board to steer.</p>
+    </main>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

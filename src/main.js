@@ -199,6 +199,7 @@ function frame(now) {
     renderer.triggerPulse();
     playEat();
     previousScore = state.score;
+    updateHUD();
   }
   if (state.status !== previousStatus) {
     if (state.status === "gameover") {

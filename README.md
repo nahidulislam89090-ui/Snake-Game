@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Snake Game
 
 A modern, polished browser Snake game built with vanilla HTML, CSS, and JavaScript (ES modules). No build step or runtime dependencies required.
@@ -71,3 +72,6 @@ This runs Node's built-in test runner against `tests/game.test.js`.
 - Audio is initialized after user interaction to comply with browser autoplay policies.
 - The game auto-pauses when the tab loses focus.
 - Storage access is guarded so the game still runs if `localStorage` is unavailable.
+=======
+# Snake-Game
+>>>>>>> fd16874fdef5119ad5ef46645c038801b942dfab
